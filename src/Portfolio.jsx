@@ -26,9 +26,9 @@ function hexToRgba(hex, alpha) {
 }
 
 const ROLES = [
-  'Software Developer',
+  'Full Stake Developer',
   'Data Analyst',
-  'Computer Studies Teacher',
+  'Mobile Developer',
   'Founder, Ebutech Computer',
 ];
 
@@ -43,7 +43,6 @@ const NAV = [
 const SKILLS = [
   {
     subject: 'Application Development',
-    grade: 'A+',
     color: colors.azure,
     icon: Code2,
     tools: ['JavaScript', 'Node.js', 'Express', 'React', 'PostgreSQL'],
@@ -51,7 +50,6 @@ const SKILLS = [
   },
   {
     subject: 'Data & Analytics',
-    grade: 'A+',
     color: colors.magenta,
     icon: Database,
     tools: ['Python', 'SQL', 'Power BI'],
@@ -59,7 +57,6 @@ const SKILLS = [
   },
   {
     subject: 'Cloud & Infrastructure',
-    grade: 'A-',
     color: colors.lime,
     icon: Cloud,
     tools: ['AWS', 'Docker', 'CI/CD basics'],
@@ -67,7 +64,6 @@ const SKILLS = [
   },
   {
     subject: 'Teaching & Leadership',
-    grade: 'A+',
     color: colors.amber,
     icon: GraduationCap,
     tools: ['Curriculum design', 'Mentoring', 'Team building'],
@@ -89,12 +85,16 @@ const EXPERIENCE = [
   },
   {
     period: 'Ongoing',
-    role: 'Computer Studies & Data Processing Teacher',
-    org: 'Javid School, Oyigbo',
+    role: 'Computer Studies teacher and Software developer',
+    org: 'Evesantos School, Oyigbo',
     color: colors.amber,
     points: [
-      'Teaches JSS1–SS3 Computer Studies and Data Processing',
-      'Writes curriculum-aligned lesson notes, schemes of work and exams across subjects',
+      'Teaches JSS1–SS3 Computer Studies teacher and Software developer',
+      'Developed and maintained web/mobile applications using [flutter, Node.jsm, Express, Next.js, React,]',
+      'Built a School-record management platform to digitize[students intake, class counting, result, result pin checker, Result checking]', 
+      'Designed and consumed REST APIs for Ebuschool',
+      'Managed databases using [postgresql, mongoDB]',
+      'Taught programming/computer science concepts [Students/Audience]', 
       'Uses the classroom as a live testbed for EbuSchool features',
     ],
   },
@@ -113,11 +113,11 @@ const EXPERIENCE = [
 
 const PROJECTS = [
   {
-    title: 'EbuSchool',
+    title: 'School Management System (Ebuschool)',
     color: colors.azure,
     tag: 'Flagship Product',
-    desc: 'A full-stack school management platform covering student records, class management, results and subjects, built on Node.js, Express, React, PostgreSQL and Drizzle ORM, containerised with Docker. Piloting live at Eagles Link Academy.',
-    stack: ['Node.js', 'Express', 'React', 'PostgreSQL', 'Docker'],
+    desc: 'A full-stack platform that helps schools manage student records, attendence, academic results, staff, fees and administrative operation digitally.',
+    stack: ['Node.js', 'Express', 'React', 'PostgreSQL', 'redis', 'Docker'],
   },
   {
     title: 'Ebutech Insurance Dashboard',
@@ -226,7 +226,7 @@ export default function Portfolio() {
           }}
         />
         <div className="relative max-w-6xl mx-auto px-6 pt-20 pb-24 md:pt-28 md:pb-32">
-          <p className="mono text-sm mb-4" style={{ color: colors.lime }}>$ whoami</p>
+          <p className="mono text-sm mb-4" style={{ color: colors.lime }}> who am i</p>
           <h1 className="display font-bold leading-[0.95] text-5xl sm:text-6xl md:text-7xl mb-6">
             Goodluck.
           </h1>
@@ -240,9 +240,9 @@ export default function Portfolio() {
             </span>
           </div>
           <p className="max-w-xl text-lg mb-10" style={{ color: colors.muted }}>
-            I teach the concepts, then I ship the code. Seven-plus years building full-stack
-            software and data tools, based in Oyigbo, Rivers State, Nigeria — open to remote
-            roles and freelance work worldwide.
+            I teach the concepts, then I ship the code. 7+ years building full-stack
+            software, Mobile Applications, and data-driven tools, based in Nigeria, open to international 
+            remote opportunities and relocation.
           </p>
           <div className="flex flex-wrap gap-4 mb-14">
             <a
@@ -290,10 +290,8 @@ export default function Portfolio() {
           <p className="mono text-xs mb-3" style={{ color: colors.azure }}>01 / ABOUT</p>
           <h2 className="display text-3xl font-bold mb-6">Two rooms, one habit of building.</h2>
           <p className="leading-relaxed mb-4" style={{ color: colors.muted }}>
-            I split my time between the classroom, where I teach Computer Studies and Data
-            Processing, and the terminal, where I build the systems those lessons are drawn
-            from. I'm the founder of Ebutech Computer, a CAC-registered software and data
-            services company, and I hold a B.Sc. in Computer Science.
+            I'm Goodluck, a full stack and mobile developer with 7+ years of experience buildingsoftware and data-driven solution.
+            I also have a background in computer science education, which has strengthened my ability to communicate complex technical concepts abd clearly
           </p>
           <p className="leading-relaxed" style={{ color: colors.muted }}>
             Right now I'm working toward AWS Solutions Architect Associate (SAA-C03)
